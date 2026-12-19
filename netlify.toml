@@ -1,0 +1,13 @@
+[build]
+  command       = "pnpm --filter @workspace/zyphrapos run build"
+  publish       = "artifacts/zyphrapos/dist/public"
+
+[build.environment]
+  PORT      = "3000"
+  BASE_PATH = "/"
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200

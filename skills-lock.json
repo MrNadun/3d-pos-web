@@ -1,0 +1,104 @@
+{
+  "skills": {
+    "brandkit": {
+      "computedHash": "",
+      "skillPath": "skills/brandkit/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "design-taste-frontend": {
+      "computedHash": "",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "design-taste-frontend-v1": {
+      "computedHash": "",
+      "skillPath": "skills/taste-skill-v1/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "full-output-enforcement": {
+      "computedHash": "",
+      "skillPath": "skills/output-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "gpt-taste": {
+      "computedHash": "",
+      "skillPath": "skills/gpt-tasteskill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "high-end-visual-design": {
+      "computedHash": "",
+      "skillPath": "skills/soft-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "image-to-code": {
+      "computedHash": "",
+      "skillPath": "skills/image-to-code-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "imagegen-frontend-mobile": {
+      "computedHash": "",
+      "skillPath": "skills/imagegen-frontend-mobile/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "imagegen-frontend-web": {
+      "computedHash": "",
+      "skillPath": "skills/imagegen-frontend-web/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "industrial-brutalist-ui": {
+      "computedHash": "",
+      "skillPath": "skills/brutalist-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "minimalist-ui": {
+      "computedHash": "",
+      "skillPath": "skills/minimalist-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "redesign-existing-projects": {
+      "computedHash": "",
+      "skillPath": "skills/redesign-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "stitch-design-taste": {
+      "computedHash": "",
+      "skillPath": "skills/stitch-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "systematic-debugging": {
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "computedHash": "14693affd1af7c3c480d49856f25f3315dd19c418d9ec554da4890f533825153",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
